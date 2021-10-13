@@ -29,6 +29,8 @@
 
 ```
 
+> **﻿location.href='test3.html?a='+i1.value+'&b='+i2.value+'&c='+i3.value;**<br>
+> 자바스크립트에서 다음 페이지에서 원하는 값을 가져올 수 있도록 코딩
 
 
 ```
@@ -64,9 +66,8 @@ document.write(
 ```
 
 
-기본적으로 자바스크립트 내장 함수인
-
-**location.search를 이용하여 URL 물음표 뒤에 있는 파라미터들을 가져올 수 있다.**
+> 기본적으로 자바스크립트 내장 함수인
+> location.search를 이용하여 URL 물음표 뒤에 있는 파라미터들을 가져올 수 있다.
 
 ```
 <!DOCTYPE html>
